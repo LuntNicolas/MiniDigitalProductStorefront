@@ -1,24 +1,33 @@
-# README
+# Mini Digital Product Storefront API
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+A REST API built with Ruby on Rails.
 
-Things you may want to cover:
+## Endpoints
 
-* Ruby version
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| GET | /products | All products |
+| GET | /products/:id | Single product |
+| POST | /products | Create product |
+| DELETE | /products/:id | Delete product |
+| GET | /orders | All orders |
+| POST | /orders | Place an order |
 
-* System dependencies
+## Setup
 
-* Configuration
+```bash
+bundle install
+rails db:create db:migrate db:seed
+rails server
+```
 
-* Database creation
+## Tests
 
-* Database initialization
+```bash
+rails test
+```
 
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+## Tech Stack
+- Ruby on Rails 8
+- SQLite
+- REST API (JSON)
